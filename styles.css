@@ -1,6 +1,6 @@
 :root {
-  --accent: #153e75;
-  --accent-hover: #0b264d;
+  --accent: #1e5499;
+  --accent-hover: #143c70;
   --ink: #171c22;
   --ink-body: #333b45;
   --muted: #6c7580;
@@ -250,7 +250,7 @@ h2 {
   line-height: 1.5;
   color: var(--ink-body);
 }
-.cv-detail a { color: var(--ink-body); text-decoration: underline; text-decoration-color: rgba(21, 62, 117, 0.28); text-underline-offset: 2px; }
+.cv-detail a { color: var(--ink-body); text-decoration: underline; text-decoration-color: rgba(30, 84, 153, 0.34); text-underline-offset: 2px; }
 .cv-detail a:hover { color: var(--accent); text-decoration-color: var(--accent); }
 .cv-sub {
   margin: 1px 0 0;
@@ -339,7 +339,7 @@ h2 {
   color: var(--ink);
   font-weight: 600;
   text-decoration: underline;
-  text-decoration-color: rgba(21, 62, 117, 0.35);
+  text-decoration-color: rgba(30, 84, 153, 0.38);
   text-underline-offset: 2px;
 }
 .paper-venue {
